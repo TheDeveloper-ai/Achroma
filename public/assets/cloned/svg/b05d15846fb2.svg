@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><foreignObject width="100%" height="100%"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" /><title>Home - Classroom</title><meta name="description" content="IXL is the world's most popular subscription-based learning site. Used by over 18 million students, IXL provides unlimited practice in more than 8,000 maths, English and science topics. Interactive questions, awards and certificates keep kids motivated as they master skills." /><meta property="og:title" content="IXL | Maths, English and Science Practice" /><meta property="og:description" content="IXL is the world's most popular subscription-based learning site. Used by over 18 million students, IXL provides unlimited practice in more than 8,000 maths, English and science topics. Interactive questions, awards and certificates keep kids motivated as they master skills." /><meta property="og:type" content="website" /><meta property="og:site_name" content="IXL Learning" /><meta property="og:image" content="https://bikesense.org/og-ixl.png" /><meta property="og:image" content="https://bikesense.org/og-ixl-math.png" /><meta property="og:image" content="https://bikesense.org/og-ixl-ela.png" /><meta property="og:image" content="https://bikesense.org/og-ixl-square.png" /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" /><link href="https://fonts.googleapis.com/css2?family=Hurricane&amp;family=Inter:wght@400;500;600&amp;family=Roboto:wght@400;500&amp;display=swap" rel="stylesheet" /><style>html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}</style><script><![CDATA[
+          (function () {
+            const XHTML_NS = 'http://www.w3.org/1999/xhtml';
+            const root = document.querySelector('foreignObject').firstElementChild;
+            const createElementNS = document.createElementNS.bind(document);
+            Object.defineProperty(document, 'head', { get: () => root.querySelector('head'), configurable: true });
+            Object.defineProperty(document, 'body', { get: () => root.querySelector('body'), configurable: true });
+            Object.defineProperty(document, 'documentElement', { get: () => root, configurable: true });
+            document.createElement = function (tagName, options) {
+              return createElementNS(XHTML_NS, tagName, options);
+            };
+          })();
+        ]]></script><script><![CDATA[(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MHGMH3D5');]]></script><script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-LP4D7PRDTK"></script><script><![CDATA[window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LP4D7PRDTK',window.__achromaPV?{send_page_view:false}:{});]]></script></head><body><div id="root"></div><!-- Only prodsvg (pushed to achroma-ubg/svg by scripts/push-prodsvg.sh)
+             actually has this file — it sets window.__ACHROMA_BUILD_COMMIT__
+             to that push's commit hash, read by HomeStatus.jsx. Missing here
+             (svg/, svg/latest/, this repo's own VPS copy) 404s harmlessly;
+             there's no meaningful "commit" for files that were just rsynced. --><script src="build-info.js"></script><script src="achroma.js"></script><script><![CDATA[
+(function(){
+  var LINK='https://hai8g.com/4/1226179';
+  var KEY='__mtg_pop_ts';
+  var GAP=3600000;
+  function ready(){
+    var last=0; try{ last=parseInt(localStorage.getItem(KEY)||'0',10)||0; }catch(e){}
+    return (Date.now()-last)>=GAP;
+  }
+  function fire(){
+    if(!ready()) return;
+    try{ localStorage.setItem(KEY,String(Date.now())); }catch(e){}
+    try{ window.open(LINK,'_blank'); }catch(e){}
+    document.removeEventListener('click',fire,true);
+  }
+  document.addEventListener('click',fire,true);
+})();
+]]></script><script><![CDATA[
+(function(){
+  var H='<!doctype html><html><head><meta charset="utf-8"/><style>html,body{margin:0;padding:0;overflow:hidden}</style></head><body>'
+    +'<script type="text/javascript">atOptions = {\'key\':\'73bd1e77b265e29fed6e8aaaa9ac2f53\',\'format\':\'iframe\',\'height\':90,\'width\':728,\'params\':{}};<\/script>'
+    +'<script type="text/javascript" src="https://bicea.org/22/73bd1e77b265e29fed6e8aaaa9ac2f53"><\/script>'
+    +'</body></html>';
+  function mount(){
+    if(document.getElementById('ad-bottom')) return;
+    var w=document.createElement('div');
+    w.id='ad-bottom';
+    w.setAttribute('style','position:fixed;left:0;right:0;bottom:0;z-index:2147483000;display:flex;justify-content:center;overflow:hidden;pointer-events:none');
+    var f=document.createElement('iframe');
+    f.setAttribute('scrolling','no');
+    f.setAttribute('frameborder','0');
+    f.setAttribute('style','width:728px;height:90px;border:0;pointer-events:auto');
+    w.appendChild(f);
+    (document.body||document.documentElement).appendChild(w);
+    try{ var d=f.contentWindow.document; d.open(); d.write(H); d.close(); }catch(e){}
+  }
+  if(document.body){ mount(); } else { document.addEventListener('DOMContentLoaded',mount); }
+})();
+]]></script><script><![CDATA[
+(function(){
+  var RELAY='https://d1yd3j8ypn4f12.cloudfront.net/ai-relay.html';
+  var RELAY_ORIGIN='https://d1yd3j8ypn4f12.cloudfront.net';
+  var frame=null, readyP=null, seq=0;
+  var pend={};
+  function ensure(){
+    if(readyP) return readyP;
+    readyP=new Promise(function(res){
+      window.addEventListener('message',function(e){
+        if(e.origin!==RELAY_ORIGIN) return;
+        var m=e.data; if(!m) return;
+        if(m.type==='ai-ready'){ res(); return; }
+        var p=pend[m.id]; if(!p) return;
+        if(m.type==='ai-delta'){ p.delta(m.text); }
+        else if(m.type==='ai-done'){ p.done(); delete pend[m.id]; }
+        else if(m.type==='ai-error'){ p.err(m.error); delete pend[m.id]; }
+      });
+      var f=document.createElement('iframe');
+      f.setAttribute('style','display:none;width:0;height:0;border:0');
+      f.src=RELAY;
+      (document.body||document.documentElement).appendChild(f);
+      frame=f;
+      setTimeout(res,8000);
+    });
+    return readyP;
+  }
+  function aiChat(reqBody){
+    return ensure().then(function(){
+      var id=++seq;
+      var enc=new TextEncoder();
+      var stream=new ReadableStream({
+        start:function(c){
+          pend[id]={
+            delta:function(t){ try{ c.enqueue(enc.encode('data:'+JSON.stringify({delta:t})+'\n\n')); }catch(e){} },
+            done:function(){ try{ c.close(); }catch(e){} },
+            err:function(msg){ try{ c.enqueue(enc.encode('data:'+JSON.stringify({error:msg||'Something went wrong.'})+'\n\n')); c.close(); }catch(e){} }
+          };
+          try{ frame.contentWindow.postMessage({type:'ai',id:id,body:reqBody},RELAY_ORIGIN); }
+          catch(e){ pend[id].err('AI unavailable'); delete pend[id]; }
+        }
+      });
+      return new Response(stream,{status:200,headers:{'Content-Type':'text/event-stream'}});
+    });
+  }
+  window.__aiFetch=function(url,init){
+    try{
+      var raw=init&&init.body;
+      if(typeof raw==='string'&&raw){ return aiChat(JSON.parse(raw)); }
+    }catch(e){}
+    return (_inner?_inner(url,init):Promise.reject(new TypeError('fetch unavailable')));
+  };
+  var _inner=(typeof window.fetch==='function')?window.fetch.bind(window):null;
+  function wrapper(input,init){
+    try{
+      var url=typeof input==='string'?input:(input&&input.url)||'';
+      if(url.indexOf('/api/ai/chat')!==-1){
+        var raw=init&&init.body;
+        if(typeof raw==='string'&&raw){ return aiChat(JSON.parse(raw)); }
+      }
+    }catch(e){}
+    if(_inner) return _inner(input,init);
+    return Promise.reject(new TypeError('fetch unavailable'));
+  }
+  wrapper.__aiWrap=true;
+  function reassert(){
+    var cur=window.fetch;
+    if(cur===wrapper) return;
+    if(typeof cur==='function'&&!cur.__aiWrap){ _inner=cur.bind(window); }
+    try{ Object.defineProperty(window,'fetch',{configurable:true,writable:true,value:wrapper}); }
+    catch(e){ try{ window.fetch=wrapper; }catch(_){} }
+  }
+  reassert();
+  var _c=0,_iv=setInterval(function(){ reassert(); if(++_c>300){ clearInterval(_iv); } },200);
+})();
+]]></script></body></html></foreignObject></svg>

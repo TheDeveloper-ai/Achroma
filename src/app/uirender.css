@@ -1,0 +1,7 @@
+@keyframes modal-pop-in { 
+  0% { opacity: 0; transform: scale(0.97) translateY(4px); }
+  100% { opacity: 1; transform: scale(1) translateY(0px); }
+}
+
+[data-cid="n80"]::placeholder{color:rgba(255, 255, 255, 0.45)}
+[data-cid="n93"]::placeholder{color:rgba(255, 255, 255, 0.35)}

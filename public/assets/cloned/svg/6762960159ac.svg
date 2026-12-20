@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><foreignObject width="100%" height="100%"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><script><![CDATA[
+(function () {
+  var XHTML_NS = 'http://www.w3.org/1999/xhtml';
+  var root = document.querySelector('foreignObject').firstElementChild;
+  var createElementNS = document.createElementNS.bind(document);
+  Object.defineProperty(document, 'head', { get: function () { return root.querySelector('head'); }, configurable: true });
+  Object.defineProperty(document, 'body', { get: function () { return root.querySelector('body'); }, configurable: true });
+  Object.defineProperty(document, 'documentElement', { get: function () { return root; }, configurable: true });
+  document.createElement = function (tagName, options) { return createElementNS(XHTML_NS, tagName, options); };
+  var addEventListener = EventTarget.prototype.addEventListener, added = [];
+  EventTarget.prototype.addEventListener = function (type, fn, opts) {
+    if (this === window || this === document) added.push([this, type, fn, opts]);
+    return addEventListener.call(this, type, fn, opts);
+  };
+  window.__dropLoaderListeners = function () {
+    EventTarget.prototype.addEventListener = addEventListener;
+    added.forEach(function (a) { a[0].removeEventListener(a[1], a[2], a[3]); });
+  };
+})();
+]]></script>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Achroma</title>
+    <style>
+        html, body { margin: 0; height: 100%; background: #07182D; }
+        .ldr { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+        .ldr > span { width: 38px; height: 38px; border: 3px solid rgba(255,255,255,0.15); border-top-color: #C59B27; border-radius: 50%; animation: sp 0.8s linear infinite; }
+        @keyframes sp { to { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div class="ldr"><span/></div>
+
+<script><![CDATA[
+(function () {
+  setTimeout(async function () {
+    try {
+      var res = await fetch("app.svg", { cache: 'reload' });
+      var doc = new DOMParser().parseFromString(await res.text(), 'image/svg+xml');
+      if (doc.getElementsByTagName('parsererror').length) throw new Error('bad svg');
+      var svgRoot = document.children[0];
+      delete document.head; delete document.body; delete document.documentElement; delete document.createElement;
+      window.__dropLoaderListeners(); delete window.__dropLoaderListeners;
+      var root = document.importNode(doc.documentElement, true);
+      var pending = Array.prototype.slice.call(root.getElementsByTagNameNS('*', 'script')).map(function (s) {
+        var mark = document.createComment('');
+        s.parentNode.replaceChild(mark, s);
+        return [mark, s];
+      });
+      document.replaceChild(root, svgRoot);
+      for (var i = 0; i < pending.length; i++) {
+        var mark = pending[i][0], old = pending[i][1];
+        var s = document.createElementNS(old.namespaceURI, 'script');
+        for (var a = 0; a < old.attributes.length; a++) s.setAttribute(old.attributes[a].name, old.attributes[a].value);
+        s.textContent = old.textContent;
+        var external = old.hasAttribute('src') || old.hasAttribute('href');
+        if (external && !old.hasAttribute('async')) {
+          await new Promise(function (done) { s.onload = s.onerror = done; mark.parentNode.replaceChild(s, mark); });
+        } else {
+          mark.parentNode.replaceChild(s, mark);
+        }
+      }
+      window.dispatchEvent(new Event('load'));
+    } catch (e) {}
+  }, 500);
+})();
+]]></script></body></html></foreignObject></svg>
